@@ -1,0 +1,5 @@
+<meta>
+    <info author="ArcaPay" name="arcapay" version="1.0.0" type="script" description="ArcaPay - Entrega automatica de produtos" />
+    <script src="config.lua" type="server" />
+    <script src="server.lua" type="server" />
+</meta>
