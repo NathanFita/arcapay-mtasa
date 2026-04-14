@@ -3,7 +3,7 @@ Config = {
     Token = "SEU_TOKEN_AQUI",
 
     -- URL da API
-    ApiUrl = "https://arcapay.org/api/v1/fivem",
+    ApiUrl = "https://arcapay.org/api/v1",
 
     -- Intervalo de polling em ms
     PollInterval = 10000,
